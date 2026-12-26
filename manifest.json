@@ -1,0 +1,19 @@
+{
+  "name": "Sable inutile",
+  "short_name": "Sable",
+  "description": "Un bac à sable coloré avec moulins et bascule, parfaitement inutile et très satisfaisant.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "categories": ["games", "entertainment"],
+  "background_color": "#131729",
+  "theme_color": "#131729",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
